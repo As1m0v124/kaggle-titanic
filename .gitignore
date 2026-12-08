@@ -1,0 +1,21 @@
+# Python & Virtual Environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Kaggle competition data (do not redistribute official competition CSVs)
+data/*.csv
+data/*.zip
+!data/.gitkeep
+
+# Generated Kaggle submission CSVs (reproducible via src/ scripts)
+outputs/submission*.csv
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
